@@ -9,3 +9,4 @@ Welcome to the PegboardScanner wiki!
 
 1. [Setting up the Raspberry Pi](wiki/Setting-up-the-Raspberry-Pi)
 2. [Connecting the RGB Panel](wiki/Connecting-the-RGB-Panel)
+3. [Testing with demo programs](wiki/Testing-with-demo-programs)
