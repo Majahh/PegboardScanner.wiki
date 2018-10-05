@@ -8,4 +8,4 @@ Welcome to the PegboardScanner wiki!
 ## How we did it
 
 1. [Setting up the Raspberry Pi](wiki/Setting-up-the-Raspberry-Pi)
-2. Connecting the RGB Panels
+2. [Connecting the RGB Panel](wiki/Connecting-the-RGB-Panel)
