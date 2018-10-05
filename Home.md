@@ -9,7 +9,7 @@ Welcome to the PegboardScanner wiki!
 * Micro SD card, 32GB (for Raspberry Pi)
 * Standard micro USB power supplies (for Raspberry Pi)
 * Power supply 5V/2A (for Raspberry Pi)
-* A monitor and a keyboard
+* A monitor and a keyboard (during the set-up)
 
 ## How we did it
 
