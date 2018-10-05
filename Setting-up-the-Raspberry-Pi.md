@@ -1,5 +1,5 @@
 # Installing Raspbian
-Follow the guides from http://raspberrypi.org
+Follow the guides from http://raspberrypi.org to transfer Raspbian to the SD Card.
 
 # Disabling window manager
 We don't intend to connect a monitor to the LCD. Let's disable the desktop environment to save power.
@@ -16,7 +16,7 @@ https://www.raspberrypi.org/documentation/configuration/wireless/wireless-cli.md
 See how here: https://www.raspberrypi.org/documentation/remote-access/ssh/
 
 ## Raspberry IP Address
-The Raspberry will by default be accessible over the local network as `raspberrypi.local`. For instance, we can PING it:
+The Raspberry will by default be accessible over the local network as `raspberrypi.local` (mDNS, Bonjour network name). For instance, we can PING it:
 ```dybber@yoga:~$ ping raspberrypi.local
 PING raspberrypi.local (192.168.8.109) 56(84) bytes of data.
 64 bytes from raspberrypi (192.168.8.109): icmp_seq=1 ttl=64 time=1.54 ms
@@ -24,9 +24,17 @@ PING raspberrypi.local (192.168.8.109) 56(84) bytes of data.
 ...
 ```
 
-## Accessing the Raspberry Pi via SSH
+We can change the hostname of the Raspberry Pi in `/etc/hostname`, which will be reflected in its mDNS network name. E.g. editing the hostname to "pi0"
 
-## Tranfering files to the Raspberry Pi
+
+## Accessing the Raspberry Pi via SSH
+```ssh pi@pi0.local```
+
+## Transferring files to the Raspberry Pi
+```scp your/local/file pi@pi0.local:./where/to/place/on/the/pi```
 
 ## Mounting the Pi locally as a remote filesystem
+```sshfs pi@pi0.local:. /mnt/yourmountpoint```
 
+## Rebooting remotely
+```sudo shutdown now -r```
