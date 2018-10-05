@@ -41,11 +41,11 @@ We can change the hostname of the Raspberry Pi in `/etc/hostname`, which will be
 
 
 ### Using SSHFS to Mount Remote File Systems Over SSH
-#On Mac OSX
-## 1. Download FUSE and SSHFS from the [Osxfuse site](https://osxfuse.github.io/)
-## 2. Create a local directory in which to mount the droplet's file system
+####On Mac OSX
+#### 1. Download FUSE and SSHFS from the [Osxfuse site](https://osxfuse.github.io/)
+#### 2. Create a local directory in which to mount the droplet's file system
 ```sudo mkdir /mnt/droplet <--replace 'droplet' whatever you prefer```
-## 3. Use sshfs to mount the file system locally
+#### 3. Use sshfs to mount the file system locally
 ```sudo sshfs -o allow_other,defer_permissions root@xxx.xxx.xxx.xxx:/ /mnt/droplet```
-## 4. Now you can work with files on your droplet as if it were a physical device attached to your local machine
+#### 4. Now you can work with files on your droplet as if it were a physical device attached to your local machine
 
