@@ -35,6 +35,7 @@ We can change the hostname of the Raspberry Pi in `/etc/hostname`, which will be
 
 ### Changing file permissions.
 It might be that you can't run a file that you have transferred to the Raspberry Pi ### because it is not executable. To check and change the permissions to executable
+
 ```ls -l```
 ```chmod +x [filename]```
 
