@@ -1,10 +1,13 @@
 The picamera is allmost plug-n-play
 
 ```from picamera import PiCamera```
+
 ```from time import sleep```
+
 ```camera = PiCamera()```
 
 ```sleep(5)```
+
 ```camera.capture('/home/pi/image.jpg')```
 
 
